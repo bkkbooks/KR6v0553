@@ -1,0 +1,972 @@
+canonical_identifier: bkk:krp/KR6v0553/LC/v1
+canonical_location: https://kanripo.org/bkk/KR6v0553/LC/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 西藏佛學原論及佛學論著選集
+  identifiers:
+    krp: KR6v0553
+    cbeta: LC03n0003
+    cbeta_old_id: LC03n0003
+    authorityid: CA0008259
+    json_key: LC0003
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/LC/LC03/LC03n0003.xml
+    old_id: LC03n0003
+  edition:
+    short: LC
+assets:
+  parts:
+  - {seq: 1, filename: KR6v0553_001-LC.yaml, hash: 'sha256:a67fc7d5ff0be2b2ba7906d8a31c48ceb51c49cfb633f2f990d4f97e366021d8'}
+  - {seq: 2, filename: KR6v0553_002-LC.yaml, hash: 'sha256:ea02bee1fd0877141c45d99b4dc5c5156449e8b639c88a785d53bee534a9cb94'}
+  - {seq: 3, filename: KR6v0553_003-LC.yaml, hash: 'sha256:f0eb238f2115562a5a1ca0f09c85fa3c8d9ce2849017c7dcc4d1d6a38400920a'}
+  - {seq: 4, filename: KR6v0553_004-LC.yaml, hash: 'sha256:4a8c08f1e62a52105216a04b7ff03121811e8900187c3a52390afac3a8482d85'}
+  - {seq: 5, filename: KR6v0553_005-LC.yaml, hash: 'sha256:233949551ec5e7ecbf9257d2934400457b84c23a0cfbc23def968becfa56962a'}
+  - {seq: 6, filename: KR6v0553_006-LC.yaml, hash: 'sha256:7e5d2c35e85d2071f09aef6c55ded3ee5e973c576960ed13614f70f60e648edb'}
+  - {seq: 7, filename: KR6v0553_007-LC.yaml, hash: 'sha256:4481d22547e51e337e3fae099eae80051a02f96535f95dc26a4fcd542253fcd9'}
+  - {seq: 8, filename: KR6v0553_008-LC.yaml, hash: 'sha256:c1db9214e5810cb3415370bcc80688e6f04e02e866112fc406eb171b54fa14eb'}
+  - {seq: 9, filename: KR6v0553_009-LC.yaml, hash: 'sha256:158b04889aeb10d4fb43d5e8848c5b132796a1c13f66b991c0c850dcb8252035'}
+  - {seq: 10, filename: KR6v0553_010-LC.yaml, hash: 'sha256:6d320de933f7a5b269a4f2c2c289e5006b8f81f657fbc211ecf5762b0204d39a'}
+  - {seq: 11, filename: KR6v0553_011-LC.yaml, hash: 'sha256:d502141a736a2177ae6ab567051eaa7d0906d6ad06174b3c0b961140d974e56d'}
+  - {seq: 12, filename: KR6v0553_012-LC.yaml, hash: 'sha256:5e633a19d744c4d10219f4dc7f3e68e36a2c889b6a79cce489f01625f7a0c6da'}
+  - {seq: 13, filename: KR6v0553_013-LC.yaml, hash: 'sha256:beae4a45db11c871538f12ef32daed43455120d0e2c9c46328f20b8c6c7f56a3'}
+  - {seq: 14, filename: KR6v0553_014-LC.yaml, hash: 'sha256:50a2192ee532906d250ff26f4966ef5c819800bd55cf73f21b4c8f9423c75bfe'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0553_001-LC.markers.yaml, hash: 'sha256:5b78cab433dda90ded219f0fb0b7dfca0ed652f0a4cb90a6a6fbbd1539670b13'}
+  - {seq: 2, role: markers, filename: assets/KR6v0553_002-LC.markers.yaml, hash: 'sha256:6e4b0830025a8e8513294136e7bf52a694297d423d2c19df5d48949838232c9b'}
+  - {seq: 3, role: markers, filename: assets/KR6v0553_003-LC.markers.yaml, hash: 'sha256:ea0d570b2907a9658eb0b0bcf9758e50b3a01e3b7aca940edba6ef8e500e45c4'}
+  - {seq: 4, role: markers, filename: assets/KR6v0553_004-LC.markers.yaml, hash: 'sha256:b6996369b2c412563aa744fc9759e2daca188addcfa0594435470342537bd03c'}
+  - {seq: 5, role: markers, filename: assets/KR6v0553_005-LC.markers.yaml, hash: 'sha256:ed07155d7ab1c4d10473c6526f7b315aad23ce9c7545d662c6a6ce94f00dd477'}
+  - {seq: 6, role: markers, filename: assets/KR6v0553_006-LC.markers.yaml, hash: 'sha256:607985e4d8018ab0f534801a8c7db79feeefc46c103eab18dabae904c0558788'}
+  - {seq: 7, role: markers, filename: assets/KR6v0553_007-LC.markers.yaml, hash: 'sha256:a51dbec2743154470d93b65fdceebb71d5c3948e4644f0cfd516f350212b32a1'}
+  - {seq: 8, role: markers, filename: assets/KR6v0553_008-LC.markers.yaml, hash: 'sha256:df7d1a5920dfa0c0e22e7b4575d1cfa65897a5232014fe7e2c0776c120df6c40'}
+  - {seq: 9, role: markers, filename: assets/KR6v0553_009-LC.markers.yaml, hash: 'sha256:19bf530a18e23c7db261d4893bf944ab6a93fef053450705513278ad6bcc0f60'}
+  - {seq: 10, role: markers, filename: assets/KR6v0553_010-LC.markers.yaml, hash: 'sha256:4667d6ff7c001412afd4f046029cb67d0f7a1a613dd55e6a2e56ee2c0a95e33e'}
+  - {seq: 11, role: markers, filename: assets/KR6v0553_011-LC.markers.yaml, hash: 'sha256:4a595d20176c06adc1dd9a2fd4b880ebb74396df29454a9910a7e68e869b45c6'}
+  - {seq: 12, role: markers, filename: assets/KR6v0553_012-LC.markers.yaml, hash: 'sha256:ccf6ac223d984b409dcd5970c0b80429f8afda73d6c2629862c3466906525111'}
+  - {seq: 13, role: markers, filename: assets/KR6v0553_013-LC.markers.yaml, hash: 'sha256:fab4728657972eb0e7b0fd079122ae059742388433476d02474500bdcdeedeff'}
+  - {seq: 14, role: markers, filename: assets/KR6v0553_014-LC.markers.yaml, hash: 'sha256:3e53fb79c039d0b18179c8c5ae1bb934093f9302b5cee18d55d986807a2e7087'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0553_LC_001-juan-start
+    span:
+    - body
+    - 0
+    - 3640
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0553_LC_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 漢藏佛學溝通的第一步
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0553_LC_002-juan-start
+    span:
+    - body
+    - 0
+    - 7581
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0553_LC_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 西藏佛學原論
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0553_LC_002-mulu-2
+    span:
+    - body
+    - 193
+    - 193
+  label: 一　西藏佛學之淵源
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0553_LC_002-mulu-3
+    span:
+    - body
+    - 387
+    - 387
+  label: （一）印度佛學分化時期
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0553_LC_002-mulu-4
+    span:
+    - body
+    - 4698
+    - 4698
+  label: （二）印度佛學衰頹時期
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0553_LC_003-juan-start
+    span:
+    - body
+    - 0
+    - 5174
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0553_LC_003-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 二　西藏佛學之傳播
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0553_LC_004-juan-start
+    span:
+    - body
+    - 0
+    - 5021
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0553_LC_004-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 三　西藏佛學之文獻
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0553_LC_005-juan-start
+    span:
+    - body
+    - 0
+    - 5999
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0553_LC_005-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 四　西藏佛學之學說
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0553_LC_006-juan-start
+    span:
+    - body
+    - 0
+    - 10642
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0553_LC_006-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 附錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0553_LC_006-mulu-2
+    span:
+    - body
+    - 2
+    - 2
+  label: 一　藏譯顯乘論典略目
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0553_LC_006-mulu-3
+    span:
+    - body
+    - 116
+    - 116
+  label: 一　般若類
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0553_LC_006-mulu-4
+    span:
+    - body
+    - 845
+    - 845
+  label: 二　中觀類
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0553_LC_006-mulu-5
+    span:
+    - body
+    - 3118
+    - 3118
+  label: 三　經疏類
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0553_LC_006-mulu-6
+    span:
+    - body
+    - 3777
+    - 3777
+  label: 四　瑜伽類
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0553_LC_006-mulu-7
+    span:
+    - body
+    - 5156
+    - 5156
+  label: 五　小乘類
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0553_LC_006-mulu-8
+    span:
+    - body
+    - 6264
+    - 6264
+  label: 六　本生類
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0553_LC_006-mulu-9
+    span:
+    - body
+    - 6423
+    - 6423
+  label: 七　雜撰類
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0553_LC_006-mulu-10
+    span:
+    - body
+    - 6924
+    - 6924
+  label: 八　因明類
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0553_LC_006-mulu-11
+    span:
+    - body
+    - 7894
+    - 7894
+  label: 九　聲明類
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0553_LC_006-mulu-12
+    span:
+    - body
+    - 8224
+    - 8224
+  label: 十　醫明類
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0553_LC_006-mulu-13
+    span:
+    - body
+    - 8328
+    - 8328
+  label: 十一　巧明類
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0553_LC_006-mulu-14
+    span:
+    - body
+    - 8547
+    - 8547
+  label: 十二　世論類
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0553_LC_006-mulu-15
+    span:
+    - body
+    - 8758
+    - 8758
+  label: 十三　補遺及迴向吉祥頌類
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0553_LC_006-mulu-16
+    span:
+    - body
+    - 9682
+    - 9682
+  label: 二　本書所據西藏典籍目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0553_LC_007-juan-start
+    span:
+    - body
+    - 0
+    - 17115
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0553_LC_007-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 佛學論著選集
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0553_LC_007-mulu-2
+    span:
+    - body
+    - 8
+    - 8
+  label: 百字論釋
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0553_LC_007-mulu-3
+    span:
+    - body
+    - 3703
+    - 3703
+  label: 第一章
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0553_LC_007-mulu-4
+    span:
+    - body
+    - 4384
+    - 4384
+  label: 第二章
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0553_LC_007-mulu-5
+    span:
+    - body
+    - 4818
+    - 4818
+  label: 第三章
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0553_LC_007-mulu-6
+    span:
+    - body
+    - 5494
+    - 5494
+  label: 第四章
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0553_LC_007-mulu-7
+    span:
+    - body
+    - 5859
+    - 5859
+  label: 第五章
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0553_LC_007-mulu-8
+    span:
+    - body
+    - 6416
+    - 6416
+  label: 第六章
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0553_LC_007-mulu-9
+    span:
+    - body
+    - 6638
+    - 6638
+  label: 第七章
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0553_LC_007-mulu-10
+    span:
+    - body
+    - 6908
+    - 6908
+  label: 第八章
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0553_LC_007-mulu-11
+    span:
+    - body
+    - 8139
+    - 8139
+  label: 第九章
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0553_LC_007-mulu-12
+    span:
+    - body
+    - 8963
+    - 8963
+  label: 第十章
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0553_LC_007-mulu-13
+    span:
+    - body
+    - 9606
+    - 9606
+  label: 第十一章
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0553_LC_007-mulu-14
+    span:
+    - body
+    - 9810
+    - 9810
+  label: 第十二章
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0553_LC_007-mulu-15
+    span:
+    - body
+    - 10110
+    - 10110
+  label: 第十三章
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0553_LC_007-mulu-16
+    span:
+    - body
+    - 10489
+    - 10489
+  label: 第十四章
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0553_LC_007-mulu-17
+    span:
+    - body
+    - 11112
+    - 11112
+  label: 第十五章
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0553_LC_007-mulu-18
+    span:
+    - body
+    - 11519
+    - 11519
+  label: 第十六章
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0553_LC_007-mulu-19
+    span:
+    - body
+    - 12332
+    - 12332
+  label: 第十七章
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0553_LC_007-mulu-20
+    span:
+    - body
+    - 13736
+    - 13736
+  label: 第十八章
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0553_LC_007-mulu-21
+    span:
+    - body
+    - 14249
+    - 14249
+  label: 第十九章
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6v0553_LC_007-mulu-22
+    span:
+    - body
+    - 14912
+    - 14912
+  label: 第二十章
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0553_LC_008-juan-start
+    span:
+    - body
+    - 0
+    - 3714
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6v0553_LC_008-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 論奘譯觀所緣釋論之特徵
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0553_LC_009-juan-start
+    span:
+    - body
+    - 0
+    - 6970
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0553_LC_009-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 論莊嚴經論與唯識古學
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0553_LC_009-mulu-2
+    span:
+    - body
+    - 10
+    - 10
+  label: 一　莊嚴經論之作者
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0553_LC_009-mulu-3
+    span:
+    - body
+    - 2111
+    - 2111
+  label: 二　瑜伽與唯識
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0553_LC_009-mulu-4
+    span:
+    - body
+    - 2916
+    - 2916
+  label: 三　唯識古學與今學
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0553_LC_009-mulu-5
+    span:
+    - body
+    - 3979
+    - 3979
+  label: 四　三性
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0553_LC_009-mulu-6
+    span:
+    - body
+    - 5176
+    - 5176
+  label: 五　心真如（法性心）
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6v0553_LC_009-mulu-7
+    span:
+    - body
+    - 6087
+    - 6087
+  label: 六　二分
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0553_LC_010-juan-start
+    span:
+    - body
+    - 0
+    - 2421
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6v0553_LC_010-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 安慧三十唯識釋略抄引言
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0553_LC_011-juan-start
+    span:
+    - body
+    - 0
+    - 3126
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6v0553_LC_011-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 楞伽如來藏章講義
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0553_LC_012-juan-start
+    span:
+    - body
+    - 0
+    - 4295
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0553_LC_012-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 楞伽觀妄義
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0553_LC_012-mulu-2
+    span:
+    - body
+    - 88
+    - 88
+  label: 一　妄
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0553_LC_012-mulu-3
+    span:
+    - body
+    - 1295
+    - 1295
+  label: 二　觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6v0553_LC_012-mulu-4
+    span:
+    - body
+    - 2563
+    - 2563
+  label: 三　所觀實相
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0553_LC_013-juan-start
+    span:
+    - body
+    - 0
+    - 3950
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0553_LC_013-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 辯中邊論要義
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0553_LC_013-mulu-2
+    span:
+    - body
+    - 6
+    - 6
+  label: 一　依心性本淨客塵所染立宗義
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0553_LC_013-mulu-3
+    span:
+    - body
+    - 302
+    - 302
+  label: 二　虛妄分別總說義
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0553_LC_013-mulu-4
+    span:
+    - body
+    - 434
+    - 434
+  label: 三　能所取待餘心執是遍計所執義
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0553_LC_013-mulu-5
+    span:
+    - body
+    - 741
+    - 741
+  label: 四　虛妄分別能生長雜染義
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0553_LC_013-mulu-6
+    span:
+    - body
+    - 877
+    - 877
+  label: 五　以空性說心性義
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0553_LC_013-mulu-7
+    span:
+    - body
+    - 1189
+    - 1189
+  label: 六　心性中攝正智二滅義
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0553_LC_013-mulu-8
+    span:
+    - body
+    - 1403
+    - 1403
+  label: 七　由妄對真以說障義
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0553_LC_013-mulu-9
+    span:
+    - body
+    - 1577
+    - 1577
+  label: 八　由真對妄以說真實義
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0553_LC_013-mulu-10
+    span:
+    - body
+    - 2327
+    - 2327
+  label: 九　以十真實攝一切佛所說深密義
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0553_LC_013-mulu-11
+    span:
+    - body
+    - 2513
+    - 2513
+  label: 一〇　以無所得作意而修對治義
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0553_LC_013-mulu-12
+    span:
+    - body
+    - 2880
+    - 2880
+  label: 一一　以無顛倒修菩提分為地前行義
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0553_LC_013-mulu-13
+    span:
+    - body
+    - 3272
+    - 3272
+  label: 一二　以法與法界為所緣建立無上乘義
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6v0553_LC_013-mulu-14
+    span:
+    - body
+    - 3631
+    - 3631
+  label: 一三　以止觀修習正行義
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6v0553_LC_014-juan-start
+    span:
+    - body
+    - 0
+    - 4606
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6v0553_LC_014-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 金剛經三義
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6v0553_LC_014-mulu-2
+    span:
+    - body
+    - 854
+    - 854
+  label: 一　發趣義
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6v0553_LC_014-mulu-3
+    span:
+    - body
+    - 2027
+    - 2027
+  label: 二　三假義
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6v0553_LC_014-mulu-4
+    span:
+    - body
+    - 2754
+    - 2754
+  label: 三　無住義
+  type: mulu
+  level: 1
+hash: sha256:3d67a3dfcb61a041103324f1d43a13073311baf1a22bcf384d0ae6d2bf4dc730
